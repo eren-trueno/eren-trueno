@@ -1,3 +1,4 @@
+![Banner](./gifwebp.webp)
 # Hi, I'm Eréndira Contreras! 👋
 
 ### Software Design Student & QA Analyst | Audio Engineer (9+ Years Exp) | Google Student Ambassador 🚀
